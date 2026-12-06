@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+expedientes.json
+expedientes.json.danado
